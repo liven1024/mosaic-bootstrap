@@ -1,0 +1,14 @@
+{
+  "expires_unix": 1811772863,
+  "issued_unix": 1796220863,
+  "rendezvous": [
+    {
+      "directory": "13.230.228.245:4579",
+      "identity_directory": "13.230.228.245:4580",
+      "name": "Tokyo-1",
+      "relay": "13.230.228.245:4577"
+    }
+  ],
+  "sig": "c26badfa480fddb8df8c21453ecc188112eee501603aab466c08e93177dda81892b226b9b5ec07d2f4fa8c85422205ae848531c2686702a351442c7e07faa806",
+  "version": 1
+}
